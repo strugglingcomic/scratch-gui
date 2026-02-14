@@ -112,6 +112,7 @@ const ProjectFetcherHOC = function (WrappedComponent) {
                 new URLSearchParams(location.search).get('project_url');
             if (projectUrl) {
                 if (
+                    !projectUrl.startsWith('/') &&
                     !projectUrl.startsWith('http:') &&
                     !projectUrl.startsWith('https:') &&
                     !projectUrl.startsWith('data:')
